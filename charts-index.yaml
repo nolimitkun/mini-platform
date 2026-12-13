@@ -12,8 +12,8 @@ spec:
   charts:
     - path: charts/agentgateway-crds
       name: agentgateway-crds
-      chartVersion: 1.7.0
-      appVersion: 1.7.0
+      chartVersion: v1.8.1
+      appVersion: v1.8.1
       category: agentic-ai
       upstream:
         home: https://agentgateway.dev/
@@ -21,8 +21,8 @@ spec:
         source: https://github.com/agentgateway/agentgateway
     - path: charts/agentgateway
       name: agentgateway
-      chartVersion: 1.7.0
-      appVersion: 1.7.0
+      chartVersion: v1.8.1
+      appVersion: v1.8.1
       category: agentic-ai
       upstream:
         home: https://agentgateway.dev/
