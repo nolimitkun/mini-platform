@@ -55,6 +55,15 @@ spec:
         home: https://github.com/argoproj/argo-helm
         chartRepository: https://argoproj.github.io/argo-helm
         source: https://github.com/argoproj/argo-helm
+    - path: charts/argo-workflows
+      name: argo-workflows
+      chartVersion: 2.0.11
+      appVersion: v4.1.4
+      category: workflow-orchestration
+      upstream:
+        home: https://github.com/argoproj/argo-helm
+        chartRepository: https://argoproj.github.io/argo-helm
+        source: https://github.com/argoproj/argo-helm
     - path: charts/cert-manager
       name: cert-manager
       chartVersion: v1.17.0
